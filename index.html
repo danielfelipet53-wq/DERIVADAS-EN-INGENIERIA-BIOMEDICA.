@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Las Derivadas en Ingeniería Biomédica</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- 🔹 Favicon -->
+    <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/2913/2913461.png">
+</head>
+<body>
+    <header>
+        <h1>Las Derivadas en Ingeniería Biomédica</h1>
+        <p>Aplicaciones, importancia y ejemplos en la vida real</p>
+    </header>
+
+    <nav>
+        <a href="#introduccion">Inicio</a>
+        <a href="#aplicaciones">Aplicaciones</a>
+        <a href="#vida-diaria">Vida diaria</a>
+        <a href="#quiz">Quiz</a>
+    </nav>
+
+    <section id="introduccion" class="fade-in">
+        <h2>¿Qué son las derivadas?</h2>
+        <img src="Derivadas.webp" alt="Cálculo y derivadas" class="imagen-seccion">
+        <p>
+            Las derivadas son una herramienta del cálculo que permiten analizar el cambio de una variable respecto a otra. 
+            Es decir, muestran cómo algo varía a medida que el tiempo o las condiciones cambian. 
+            En ingeniería biomédica, las derivadas ayudan a comprender procesos biológicos, señales del cuerpo humano y el funcionamiento de sistemas médicos.
+        </p>
+    </section>
+
+    <section id="aplicaciones" class="fade-in">
+        <h2>¿Para qué sirven en Ingeniería Biomédica?</h2>
+        <img src="ingeniero biomedico.jpg" alt="Electrocardiograma" class="imagen-seccion">
+        <ul>
+            <li><strong>Procesamiento de señales:</strong> ayudan a analizar electrocardiogramas (ECG) y electroencefalogramas (EEG), detectando variaciones en las señales eléctricas del cuerpo.</li>
+            <li><strong>Biomecánica:</strong> permiten calcular velocidades, aceleraciones y fuerzas para estudiar el movimiento humano o el diseño de prótesis.</li>
+            <li><strong>Modelado de sistemas biológicos:</strong> sirven para representar cómo cambian variables como la concentración de medicamentos o la glucosa en sangre con el tiempo.</li>
+            <li><strong>Control de equipos médicos:</strong> se aplican en sistemas automáticos de regulación, como los respiradores o bombas de infusión.</li>
+        </ul>
+    </section>
+
+    <section id="vida-diaria" class="fade-in">
+        <h2>En la vida cotidiana</h2>
+        <img src="Ritmo-cardíaco.jpg" alt="Frecuencia cardíaca" class="imagen-seccion">
+        <p>
+            Las derivadas no solo están presentes en los laboratorios o en los cálculos de ingeniería. 
+            También se aplican cuando medimos la velocidad de un vehículo, el crecimiento de una planta o el ritmo cardíaco durante el ejercicio. 
+            Cada vez que analizamos cómo algo cambia, estamos utilizando el concepto de derivada.
+        </p>
+    </section>
+                           <h1>VIDEO DE APLICACION EN UN CASO REAL</h1><br> 
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/HJq7MMOf96k?si=7pfU7uR3HelBx_cy" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
+    <section id="quiz" class="fade-in">
+        <h2>Quiz: ¿Qué tanto sabes sobre derivadas?</h2>
+        <form id="quizForm">
+            <div class="pregunta">
+                <p>1. ¿Qué mide una derivada?</p>
+                <label><input type="radio" name="q1" value="incorrecto"> La posición exacta de un cuerpo</label><br>
+                <label><input type="radio" name="q1" value="correcto"> El cambio de una variable respecto a otra</label><br>
+                <label><input type="radio" name="q1" value="incorrecto"> El promedio de dos variables</label>
+            </div>
+
+            <div class="pregunta">
+                <p>2. ¿En qué se aplican las derivadas en la ingeniería biomédica?</p>
+                <label><input type="radio" name="q2" value="correcto"> En el análisis de señales fisiológicas como ECG y EEG</label><br>
+                <label><input type="radio" name="q2" value="incorrecto"> Solo en el diseño de edificios</label><br>
+                <label><input type="radio" name="q2" value="incorrecto"> En la decoración de laboratorios</label>
+            </div>
+
+            <div class="pregunta">
+                <p>3. ¿Qué representa la derivada de la posición?</p>
+                <label><input type="radio" name="q3" value="incorrecto"> La fuerza</label><br>
+                <label><input type="radio" name="q3" value="correcto"> La velocidad</label><br>
+                <label><input type="radio" name="q3" value="incorrecto"> El tiempo</label>
+            </div>
+
+            <button type="button" onclick="verificarRespuestas()">Enviar respuestas</button>
+        </form>
+        <p id="resultado"></p>
+    </section>
+
+    <footer>
+        <p>DANIEL GARCIA 1102- INGENIERIA BIOMEDICA</p>
+    </footer>
+
+    <script>
+        function verificarRespuestas() {
+            const respuestas = document.querySelectorAll('input[type="radio"]:checked');
+            let puntaje = 0;
+
+            respuestas.forEach(r => {
+                if (r.value === "correcto") puntaje++;
+            });
+
+            const resultado = document.getElementById("resultado");
+            resultado.textContent = "Tu puntaje es " + puntaje + " de 3.";
+            resultado.style.backgroundColor = "#e3f2fd";
+            resultado.style.padding = "10px";
+            resultado.style.borderRadius = "5px";
+            resultado.style.transition = "all 0.4s";
+        }
+    </script>
+</body>
+</html>
